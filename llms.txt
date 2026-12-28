@@ -1,0 +1,63 @@
+# Somos Remotamente
+
+> Academia virtual de habilidades digitales para profesionales de América Latina. Cursos en español, a tu ritmo, con certificado de aprobación.
+
+Somos Remotamente ofrece varios cursos independientes en distintas áreas, en Google Classroom, sin clases en vivo ni horarios. Hay cursos completos, minicursos de habilidades blandas y cursos gratis. Al aprobar el examen final se recibe un Certificado de aprobación; en los cursos gratis, el certificado es opcional y se pide aparte. Los cursos preparan en habilidades que se usan para trabajar a distancia; no ofrecemos colocación ni garantizamos empleo. Contacto: somosremotamente@gmail.com
+
+## Páginas principales
+
+- [Inicio](https://somosremotamente.com/): qué es la academia y cómo funciona
+- [Los cursos](https://somosremotamente.com/cursos/): todos los cursos, con su página y su botón de inscripción
+- [Cursos gratis](https://somosremotamente.com/cursos-gratis/): cursos sin pagar, completos y a tu ritmo
+- [Recursos gratuitos](https://somosremotamente.com/recursos/): guías, plantillas, checklists y retos
+- [Preguntas frecuentes](https://somosremotamente.com/preguntas-frecuentes/): inscripción, pagos, acceso, examen y certificado
+- [Sobre nosotros](https://somosremotamente.com/nosotros/): misión, metodología y valores
+- [Verificar un certificado](https://somosremotamente.com/verificar/): comprobar si un certificado es válido
+
+## Cursos gratis
+
+- [Atención al cliente por WhatsApp y redes](https://somosremotamente.com/cursos/atencion-por-whatsapp-y-redes/): Un curso gratis para atender por chat con orden y buen tono: preparar tu cuenta de empresa, responder rápido y claro, crear respuestas rápidas, manejar quejas y llevar un registro de consultas
+- [Comunicación asertiva](https://somosremotamente.com/cursos/comunicacion-asertiva/): Un curso gratis para decir lo que piensas y lo que necesitas con claridad y respeto: hablar en primera persona, decir que no, pedir sin rodeos, escribir mensajes delicados y manejar críticas
+- [Escribe sin errores](https://somosremotamente.com/cursos/escribe-sin-errores/): Un curso gratis para escribir correos y mensajes con seguridad: las tildes que cambian el sentido, los signos que ordenan tus ideas, las palabras que se confunden y una rutina para revisar antes de enviar
+- [Asistente virtual desde cero](https://somosremotamente.com/cursos/asistente-virtual-desde-cero/): Un curso gratis para dar tus primeros pasos como asistente virtual: elige qué servicios ofrecer, organiza el trabajo de cada cliente, comunícate con claridad y arma tu propuesta por escrito
+- [Gmail, Drive y Calendar como un profesional](https://somosremotamente.com/cursos/gmail-drive-y-calendar/): Un curso gratis para ordenar tu correo, tus archivos y tu agenda: etiquetas y filtros en Gmail, carpetas y permisos en Drive, y reuniones claras en Calendar
+- [Adiós a la procrastinación](https://somosremotamente.com/cursos/adios-a-la-procrastinacion/): Un curso gratis para dejar de postergar: divide tus tareas en pasos pequeños, elige lo importante, dale un horario en tu calendario y concéntrate con la técnica Pomodoro
+- [Entrevistas por videollamada con confianza](https://somosremotamente.com/cursos/entrevistas-por-videollamada/): Un curso gratis para prepararte para una entrevista por videollamada: tu espacio, la plataforma, las preguntas típicas y el seguimiento, con lo que ya tienes en casa
+- [Encuentra empleos remotos reales y esquiva las estafas](https://somosremotamente.com/cursos/empleos-remotos-reales/): Un curso gratis para buscar ofertas de empleo remoto con método: dónde mirar, cómo leer una oferta y cómo reconocer una estafa antes de mandar tus datos
+- [CV y portafolio que se hacen notar](https://somosremotamente.com/cursos/cv-y-portafolio/): Un curso gratis para armar un CV de una página que pasa los filtros y se entiende rápido, y publicar un portafolio que muestre lo que sabes hacer, aunque estés empezando
+- [LinkedIn que abre puertas](https://somosremotamente.com/cursos/linkedin-abre-puertas/): Un curso gratis para armar tu perfil de LinkedIn paso a paso, con capturas reales, y usarlo para que te encuentren clientes y empresas, aunque estés empezando
+- [IA en tu día de trabajo remoto](https://somosremotamente.com/cursos/ia-en-tu-dia/): Un curso corto y gratis para usar la IA en tres tareas de todas las semanas: escribir correos, organizar tu semana y resumir información, cuidando los datos de tu trabajo
+
+## Cursos completos
+
+- [Cómo iniciar tu carrera remota](https://somosremotamente.com/cursos/carrera-remota/): El recorrido completo de la primera búsqueda: dónde están las vacantes reales, cómo se lee un anuncio y qué mira quien revisa en los primeros dos minutos
+- [Tus primeros 90 días en remoto](https://somosremotamente.com/cursos/primeros-90-dias/): Qué hacer en los tres primeros meses de un equipo distribuido, cuando nadie te ve trabajar y la confianza se construye por escrito
+- [Branding personal para profesionales remotos](https://somosremotamente.com/cursos/branding-personal/): Lo que aparece cuando alguien busca tu nombre: perfil, portafolio y presencia pública contando la misma historia
+- [Asistencia ejecutiva remota](https://somosremotamente.com/cursos/asistencia-ejecutiva/): El oficio que sostiene la operación de otra persona: agenda, bandeja de entrada, documentación y seguimiento, sin estar en la misma ciudad
+- [Reclutamiento y sourcing remoto](https://somosremotamente.com/cursos/reclutamiento-sourcing/): Cómo se busca talento cuando el equipo está repartido: dónde se encuentra, cómo se filtra y cómo se entrevista a distancia
+- [Google Sheets a nivel empleable](https://somosremotamente.com/cursos/google-sheets/): De una hoja en blanco a un reporte que alguien pueda usar: las funciones, la limpieza de datos y los formatos que sí se piden en una vacante
+- [Diseño visual con Canva para no diseñadores](https://somosremotamente.com/cursos/canva/): Criterio visual básico y manos a la obra: piezas que se entienden, respetan una marca y se producen rápido sin ser diseñador
+- [Coordinación de proyectos en remoto](https://somosremotamente.com/cursos/coordinacion-proyectos/): Cómo se lleva un proyecto adelante sin reuniones diarias: alcance claro, avance visible y decisiones que quedan escritas
+- [IA aplicada al trabajo remoto](https://somosremotamente.com/cursos/ia-aplicada/): Usar asistentes de IA como herramienta de trabajo real: qué delegarles, qué no, y cómo revisar lo que producen antes de enviarlo
+- [Automatización sin código](https://somosremotamente.com/cursos/automatizacion/): Conectar las herramientas que ya usas para que el trabajo repetitivo se haga solo, sin escribir una línea de código
+- [Prospección y ventas B2B en remoto](https://somosremotamente.com/cursos/ventas-b2b/): El proceso comercial completo a distancia: a quién buscar, cómo abrir la conversación y cómo llevarla hasta una decisión
+- [Soporte y atención al cliente en remoto](https://somosremotamente.com/cursos/soporte-cliente/): Responder bien por escrito cuando el cliente está molesto, el contexto es incompleto y la respuesta queda registrada
+- [Redacción comercial: escribir para vender](https://somosremotamente.com/cursos/redaccion-comercial/): Textos que mueven a la acción sin exagerar ni prometer de más: propuestas, páginas, correos y anuncios
+- [Gestión de redes sociales para negocios](https://somosremotamente.com/cursos/redes-sociales/): Llevar las redes de un negocio como un trabajo y no como una intuición: calendario, contenido, respuesta y números
+- [Cómo cobrar desde Latinoamérica](https://somosremotamente.com/cursos/cobrar-latam/): Las vías reales para recibir dinero del exterior desde la región, con sus costos, sus tiempos y sus riesgos sobre la mesa
+- [Freelance: conseguir y conservar clientes](https://somosremotamente.com/cursos/freelance-clientes/): El otro trabajo del freelance: encontrar clientes, acordar bien desde el principio y lograr que vuelvan
+- [Escritura profesional asíncrona](https://somosremotamente.com/cursos/escritura-asincrona/): Escribir para que te entiendan a la primera, sin reunión de por medio y sin que nadie tenga que preguntarte qué quisiste decir
+- [Inglés funcional para trabajar en remoto](https://somosremotamente.com/cursos/ingles-funcional/): El inglés que de verdad se usa en un equipo distribuido: correos, mensajes, reuniones y documentación. No gramática por la gramática
+
+## Minicursos de habilidades blandas
+
+- [Liderazgo: Lidera sin ser el jefe](https://somosremotamente.com/cursos/liderazgo/): Gánate la confianza de tu equipo, toma la iniciativa y ayuda a que todos avancen, tengas o no un cargo
+- [Oratoria: Habla en público sin que te tiemble la voz](https://somosremotamente.com/cursos/oratoria/): Prepara lo que vas a decir y dilo con calma, en una sala o frente a la cámara
+- [Inteligencia emocional: Que tus emociones no decidan por ti](https://somosremotamente.com/cursos/inteligencia-emocional/): Reconoce lo que sientes en el trabajo y responde con calma, en vez de reaccionar
+- [Dar y recibir comentarios: Critica sin herir, escucha sin ofenderte](https://somosremotamente.com/cursos/dar-y-recibir-comentarios/): Da comentarios que ayudan y recibe críticas sin tomarlas como un ataque
+- [Manejo de conflictos: Apaga los conflictos antes de que crezcan](https://somosremotamente.com/cursos/manejo-de-conflictos/): Detecta los desacuerdos a tiempo y resuélvelos con una conversación, no con una guerra de mensajes
+- [Poner límites: Aprende a decir que no (sin culpa)](https://somosremotamente.com/cursos/poner-limites/): Cuida tu tiempo y tu energía diciendo que no con respeto, sin quedar mal
+- [Negociación: Negocia con calma y sin miedo](https://somosremotamente.com/cursos/negociacion/): Prepárate, pide lo que necesitas y llega a acuerdos que funcionen para las dos partes
+- [Persuasión: Convence sin presionar](https://somosremotamente.com/cursos/persuasion/): Presenta tus ideas para que otros quieran sumarse, sin manipular ni insistir de más
+- [Trabajo en equipo a distancia: Equipos que funcionan aunque estén lejos](https://somosremotamente.com/cursos/trabajo-en-equipo-a-distancia/): Acuerdos, canales y reuniones para que un equipo trabaje bien sin estar en la misma oficina
+- [Manejo del estrés: Trabaja con calma bajo presión](https://somosremotamente.com/cursos/manejo-del-estres/): Reconoce tu estrés y usa herramientas sencillas para trabajar con calma cuando todo parece urgente
