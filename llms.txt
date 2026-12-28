@@ -10,6 +10,7 @@ Somos Remotamente ofrece varios cursos independientes en distintas áreas, en Go
 - [Los cursos](https://somosremotamente.com/cursos/): todos los cursos, con su página y su botón de inscripción
 - [Cursos gratis](https://somosremotamente.com/cursos-gratis/): cursos sin pagar, completos y a tu ritmo
 - [Recursos gratuitos](https://somosremotamente.com/recursos/): guías, plantillas, checklists y retos
+- [Guía: ¿qué hace un asistente virtual y cómo empezar?](https://somosremotamente.com/guias/que-hace-un-asistente-virtual/): tareas, un día de ejemplo y pasos para empezar
 - [Preguntas frecuentes](https://somosremotamente.com/preguntas-frecuentes/): inscripción, pagos, acceso, examen y certificado
 - [Sobre nosotros](https://somosremotamente.com/nosotros/): misión, metodología y valores
 - [Verificar un certificado](https://somosremotamente.com/verificar/): comprobar si un certificado es válido
